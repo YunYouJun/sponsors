@@ -1,15 +1,15 @@
 @use 'theme-yun/scss/css-vars.scss';
 
 :root {
-  --c-primary: #0078E7;
-  
+  --c-primary: #0068c9;
   --c-border: #eee;
 
   --qrcode-border-color: #eee;
 }
 
 html.dark {
-  --c-border: #333;
+  --c-primary: #93c5fd;
+  --c-border: #475569;
 
   --qrcode-border-color: gray;
 }

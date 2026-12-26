@@ -15,7 +15,7 @@ onMounted(() => {
     <span font="bold">
       正在重定向至
     </span>
-    <a class="text-blue-500 underline" :href="sponsorsUrl" target="_blank">
+    <a class="sponsor-url underline" :href="sponsorsUrl" target="_blank">
       {{ sponsorsUrl }}
     </a>
   </div>

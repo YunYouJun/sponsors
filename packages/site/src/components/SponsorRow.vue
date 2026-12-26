@@ -34,7 +34,7 @@ function sponsorClassName(order: number) {
 
 <template>
   <div class="sponsor-row flex justify-between" p="1" :class="sponsorClassName(i)">
-    <div w="10" class="inline-flex cursor-pointer items-center justify-start" font="mono" text="gray" @click="expand = !expand">
+    <div w="10" class="inline-flex cursor-pointer items-center justify-start" font="mono" text="gray-600 dark:gray-400" @click="expand = !expand">
       <div v-if="!expand" m="r-1" i-ri-arrow-right-s-line />
       <div v-else m="r-1" i-ri-arrow-down-s-line />
       <span>{{ i + 1 }}</span>
@@ -78,5 +78,11 @@ function sponsorClassName(order: number) {
 .third-sponsor {
   color: #795548;
   font-weight: bold;
+}
+
+html.dark {
+  .first-sponsor { color: #ffb74d; }
+  .second-sponsor { color: #b0bec5; }
+  .third-sponsor { color: #d7b9a8; }
 }
 </style>

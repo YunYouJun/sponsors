@@ -3,6 +3,7 @@ a {
 }
 
 body {
+  color: var(--yun-c-text);
   background-color: var(--yun-c-bg);
 }
 
@@ -29,8 +30,8 @@ body,
 }
 
 /* global */
-button {
-  outline: none;
+button:focus-visible {
+  outline: 2px solid var(--c-primary);
 }
 
 hr {
@@ -66,6 +67,6 @@ p {
 // sponsor-link will be disabled by AdblockPlus.
 .sponsor {
   &-url {
-    color: #0078e7;
+    color: var(--c-primary);
   }
 }

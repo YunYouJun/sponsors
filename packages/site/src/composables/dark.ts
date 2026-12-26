@@ -1,4 +1,9 @@
-import { useDark, useToggle } from '@vueuse/core'
+import { useColorMode } from '@vueuse/core'
+import { computed } from 'vue'
 
-export const isDark = useDark()
-export const toggleDark = useToggle(isDark)
+const mode = useColorMode()
+export const isDark = computed(() => mode.value === 'dark')
+
+export function toggleDark() {
+  mode.value = isDark.value ? 'light' : 'dark'
+}

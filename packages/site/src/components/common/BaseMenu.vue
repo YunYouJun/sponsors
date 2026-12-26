@@ -13,6 +13,7 @@ import pkg from '../../../package.json'
     >
       <div i-ri-github-line />
     </a>
+    <TheConfig />
   </nav>
 </template>
 

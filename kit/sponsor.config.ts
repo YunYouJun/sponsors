@@ -38,9 +38,12 @@ export default defineConfig({
   svgInlineCSS: `
   text {
     font-weight: 300;
-    fill: #777777;
+    fill: #555;
     /* font-size: 14px; */
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #cbd5e1; }
   }
   .sponsorkit-link {
     cursor: pointer;

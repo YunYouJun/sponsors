@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useHead } from '@vueuse/head'
 import pkg from '../package.json'
+import { isDark } from './composables'
 
 // https://github.com/vueuse/head
 // you can use this to manipulate the document head in any components,
@@ -8,6 +9,7 @@ import pkg from '../package.json'
 useHead({
   title: pkg.description,
   meta: [
+    { name: 'theme-color', content: computed(() => isDark.value ? '#121212' : '#ffffff') },
     { name: 'description', content: pkg.description },
   ],
 })

@@ -1,9 +1,12 @@
 <script setup lang="ts">
+import SponsorTextAvatar from '../../../sponsors/client/components/SponsorTextAvatar.vue'
+
 const route = useRoute()
-const name = route.query.name as string
+const name = computed(() => typeof route.query.name === 'string' ? route.query.name : 'Sponsor')
 </script>
 
 <template>
+  <TheConfig />
   <div class="gap-1 text-left" flex="~ wrap">
     <SponsorTextAvatar :name="name" />
     <SponsorTextAvatar :name="name" rounded />

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
-import { toggleDark } from '../composables'
+import { isDark, toggleDark } from '../composables'
 
 const { t, availableLocales, locale } = useI18n()
 function toggleLocales() {
@@ -11,11 +11,11 @@ function toggleLocales() {
 </script>
 
 <template>
-  <a class="mx-1 icon-btn" :title="t('button.toggle_dark')" @click="toggleDark()">
-    <div i="carbon-sun dark:carbon-moon" />
-  </a>
+  <button type="button" class="mx-1 icon-btn" :aria-pressed="isDark" :aria-label="t('button.toggle_dark')" :title="t('button.toggle_dark')" @click="toggleDark()">
+    <div class="i-carbon-sun dark:i-carbon-moon" />
+  </button>
 
-  <a class="mx-1 icon-btn" :class="locale === 'en' ? 'rotate-y-180' : ''" :title="t('button.toggle_langs')" @click="toggleLocales">
+  <a v-if="availableLocales.length > 1" class="mx-1 icon-btn" :class="locale === 'en' ? 'rotate-y-180' : ''" :title="t('button.toggle_langs')" @click="toggleLocales">
     <div i-ri-translate />
   </a>
 </template>

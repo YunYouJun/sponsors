@@ -11,7 +11,7 @@ const classes = computed(() => {
   return [
     `text-${props.color}-600`,
     `hover:bg-${props.color}-600`,
-    `dark:text-${props.color}-300`,
+    props.color === 'dark' ? 'dark:text-gray-200' : `dark:text-${props.color}-300`,
     `focus:ring-${props.color}-600`,
   ]
 })
@@ -21,10 +21,10 @@ const classes = computed(() => {
   <div
     font="semibold"
     p="x-4 y-1"
-    border="~ purple-300"
-    bg="white/50 dark:black/20"
+    border="~ current"
+    bg="transparent"
     text="lg"
-    class="inline-flex items-center justify-center rounded-full transition hover:(border-transparent text-white) focus:(outline-none ring-2 ring-offset-2)"
+    class="inline-flex items-center justify-center rounded-full transition hover:(border-transparent text-white) focus:(outline-none ring-2 ring-offset-2) dark:hover:text-white"
     :class="classes"
   >
     <slot />

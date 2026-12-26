@@ -13,7 +13,7 @@ onMounted(() => {
     <span font="bold">
       正在重定向至
     </span>
-    <a class="text-blue-500 underline" href="https://www.yunyoujun.cn/projects/" target="_blank">
+    <a class="sponsor-url underline" href="https://www.yunyoujun.cn/projects/" target="_blank">
       https://www.yunyoujun.cn/projects/
     </a>
   </div>

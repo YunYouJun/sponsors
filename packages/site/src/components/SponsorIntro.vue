@@ -5,7 +5,7 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <div class="post-card" m="auto" p="4" bg="white/60">
+  <div class="post-card" m="auto" p="4">
     <BaseHeader msg="Sponsors" />
     <!-- <DonateQrcode /> -->
 

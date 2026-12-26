@@ -20,7 +20,7 @@ const fontSize = computed(() => {
 
 <template>
   <div
-    class="sponsor-text-avatar size-64 inline-flex items-center justify-center bg-#e2e8f0 p-8 text-center"
+    class="sponsor-text-avatar size-64 inline-flex items-center justify-center bg-slate-200 p-8 text-center text-slate-800 dark:bg-slate-700 dark:text-slate-100"
     :class="{
       'rounded-full': props.rounded,
     }"
